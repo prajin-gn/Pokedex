@@ -29,7 +29,7 @@ function playAudio(data){
 
 function displaySpirit(data){
     const imageNode = document.querySelector("#pokeImg");
-    imageNode.src = data.sprites.other.dream_world.front_default;
+    imageNode.src = data.sprites.other.dream_world.front_default || data.sprites.other["official-artwork"].front_default;
     imageNode.style.visibility = "visible";
 }
 
